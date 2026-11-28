@@ -21,7 +21,7 @@ export const categories = [
     slug: 'familia',
     name: 'Familia',
     refPrefix: 'FAM',
-    description: 'Momentos que merecen estar en la pared.',
+    description: 'Momentos en familia y en pareja que merecen estar en la pared.',
     cover: 'https://i.pinimg.com/originals/87/70/33/877033f04d5960cddef85dcfc2b9f8b0.jpg',
   },
   {
@@ -51,5 +51,12 @@ export const categories = [
     refPrefix: 'ETN',
     description: 'Raíces, color y naturaleza salvaje.',
     cover: 'https://i.pinimg.com/originals/9e/7e/a1/9e7ea115d442885f820fc566faef52d8.jpg',
+  },
+  {
+    slug: 'moderno',
+    name: 'Moderno y oficina',
+    refPrefix: 'MOD',
+    description: 'Frases de motivación, ciudades, música y diseños modernos.',
+    cover: 'https://i.pinimg.com/originals/e6/af/3d/e6af3d33a848d73da69f1ba206fc1133.jpg',
   },
 ];
