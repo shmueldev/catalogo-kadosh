@@ -54,7 +54,7 @@ export const products = [
     format: '3 piezas',
     description: 'Tu foto de matrimonio dividida en tres piezas escalonadas. Un recuerdo para toda la vida.',
     price: null,
-    image: 'https://i.pinimg.com/originals/13/7d/17/137d1732f06f5cd9cad95c2669a75290.jpg',
+    image: 'https://i.pinimg.com/originals/97/3a/b9/973ab90c02c7919f62162fe84c0f4466.jpg',
     featured: false,
   },
   {
@@ -66,6 +66,17 @@ export const products = [
     description: 'Composición de varios cuadros con los mejores momentos de tu boda o tu familia.',
     price: null,
     image: 'https://i.pinimg.com/originals/a3/cc/1b/a3cc1b425b0e4eb6fbe856ce318a12cf.jpg',
+    featured: false,
+  },
+  {
+    id: 34,
+    name: 'Foto de boda para la alcoba',
+    reference: 'PER-005',
+    category: 'personalizados',
+    format: 'Individual',
+    description: 'Su foto de matrimonio en gran formato para colgar sobre la cama. Elegante y romántico.',
+    price: null,
+    image: 'https://i.pinimg.com/originals/37/2d/a8/372da8fedc91bb0f0f3281df059dbb46.jpg',
     featured: false,
   },
 
@@ -102,7 +113,7 @@ export const products = [
     format: 'Tríptico',
     description: 'Plumas azules y doradas alrededor de una flor en relieve color crema.',
     price: null,
-    image: 'https://i.pinimg.com/originals/8f/5f/11/8f5f11a6bb41357982747283b8ef75c9.jpg',
+    image: 'https://i.pinimg.com/originals/32/ef/0f/32ef0f28325894c8247de032dc2705f4.png',
     featured: false,
   },
   {
@@ -113,7 +124,7 @@ export const products = [
     format: 'Tríptico',
     description: 'Ramas de cerezo en flor, montañas y un sol rosado sobre el agua. Suave y sereno.',
     price: null,
-    image: 'https://i.pinimg.com/originals/54/82/60/54826056fd069970446abf27b4346bc8.jpg',
+    image: 'https://i.pinimg.com/originals/38/0f/8b/380f8b3d62b8cf38bc070b401d462f8d.jpg',
     featured: false,
   },
   {
@@ -182,6 +193,17 @@ export const products = [
     image: 'https://i.pinimg.com/originals/83/19/f7/8319f7745182b7ea5e08c2c73052acaf.jpg',
     featured: false,
   },
+  {
+    id: 36,
+    name: 'Hojas y jarrones en terracota',
+    reference: 'FLO-010',
+    category: 'flores',
+    format: 'Tríptico',
+    description: 'Jarrones blancos y negros con hojas y flores en tonos terracota y crema. Cálido para la sala.',
+    price: null,
+    image: 'https://i.pinimg.com/originals/8f/f9/d1/8ff9d19916007ed719c41ac25af1ef4d.jpg',
+    featured: false,
+  },
 
   // ── Elegancia ──
   {
@@ -239,6 +261,17 @@ export const products = [
     image: 'https://i.pinimg.com/originals/4a/ed/33/4aed33bf655dea3c33d2ada3d7e3de74.webp',
     featured: false,
   },
+  {
+    id: 35,
+    name: 'Rosa negra y oro',
+    reference: 'ELE-006',
+    category: 'elegancia',
+    format: 'Individual',
+    description: 'Una rosa grande en relieve, negra con bordes dorados, sobre fondo oscuro. Lujoso y moderno.',
+    price: null,
+    image: 'https://i.pinimg.com/originals/72/bd/16/72bd16a148f869f13d2465efe41ae6fa.jpg',
+    featured: false,
+  },
 
   // ── Fe ──
   {
@@ -271,7 +304,7 @@ export const products = [
     format: 'Individual',
     description: 'Cristo en negro y blanco con corona de espinas en hoja dorada. Sobrio e imponente.',
     price: null,
-    image: 'https://i.pinimg.com/originals/06/eb/b8/06ebb82ed4126dcd69a1396f82c6daca.png',
+    image: 'https://i.pinimg.com/originals/8f/5f/11/8f5f11a6bb41357982747283b8ef75c9.jpg',
     featured: false,
   },
   {
@@ -304,7 +337,7 @@ export const products = [
     format: 'Individual',
     description: 'José, María y el Niño bajo la estrella, en azul profundo con destellos dorados.',
     price: null,
-    image: 'https://i.pinimg.com/originals/38/0f/8b/380f8b3d62b8cf38bc070b401d462f8d.jpg',
+    image: 'https://i.pinimg.com/originals/89/c1/7d/89c17d3c4f9e8193e9b34f9cf8433f84.jpg',
     featured: false,
   },
   {
@@ -315,7 +348,7 @@ export const products = [
     format: 'Individual',
     description: 'La Virgen coronada en blancos, marfil y dorado, rodeada de flores.',
     price: null,
-    image: 'https://i.pinimg.com/originals/0d/ed/74/0ded746fe8d4a227cb479541ea02d25d.jpg',
+    image: 'https://i.pinimg.com/originals/b6/66/7e/b6667e81b0843467ec7765872359a7f9.jpg',
     featured: false,
   },
   {
@@ -326,7 +359,7 @@ export const products = [
     format: 'Individual',
     description: 'María abraza a niños de todo el mundo, en un mosaico de azules y dorados.',
     price: null,
-    image: 'https://i.pinimg.com/originals/97/3a/b9/973ab90c02c7919f62162fe84c0f4466.jpg',
+    image: 'https://i.pinimg.com/originals/54/82/60/54826056fd069970446abf27b4346bc8.jpg',
     featured: false,
   },
   {
@@ -337,7 +370,7 @@ export const products = [
     format: 'Individual',
     description: 'Paloma de alas abiertas que irradia luz dorada sobre un fondo azul noche.',
     price: null,
-    image: 'https://i.pinimg.com/originals/b6/66/7e/b6667e81b0843467ec7765872359a7f9.jpg',
+    image: 'https://i.pinimg.com/originals/61/39/89/613989d3b6bebba036c01f7aa6eef6ec.jpg',
     featured: false,
   },
 
@@ -361,7 +394,7 @@ export const products = [
     format: 'Individual',
     description: 'Silueta de antílope en negro y hoja dorada sobre fondo arena. Minimalista y elegante.',
     price: null,
-    image: 'https://i.pinimg.com/originals/ec/79/00/ec790079b95ba7590134456fd412f26f.jpg',
+    image: 'https://i.pinimg.com/originals/06/eb/b8/06ebb82ed4126dcd69a1396f82c6daca.png',
     featured: false,
   },
   {
@@ -372,7 +405,7 @@ export const products = [
     format: 'Tríptico',
     description: 'Tres mujeres africanas con vasijas, en verticales con turquesa, dorado y rojo.',
     price: null,
-    image: 'https://i.pinimg.com/originals/32/ef/0f/32ef0f28325894c8247de032dc2705f4.png',
+    image: 'https://i.pinimg.com/originals/ec/79/00/ec790079b95ba7590134456fd412f26f.jpg',
     featured: false,
   },
   {
