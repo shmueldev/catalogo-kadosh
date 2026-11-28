@@ -57,3 +57,10 @@ export const normalize = (s) =>
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase();
+
+export const callLink = () => (config.phone ? `tel:+${config.phone}` : null);
+
+export const prettyPhone = (n) => {
+  const d = String(n ?? '');
+  return d.length === 12 ? `${d.slice(2, 5)} ${d.slice(5, 8)} ${d.slice(8)}` : d;
+};

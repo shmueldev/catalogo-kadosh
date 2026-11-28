@@ -21,7 +21,7 @@ const htmlMeta = () => ({
         description: config.description,
         siteName: config.businessName,
         url: `${siteUrl}/`,
-        image: shareImage(config.hero.image, siteUrl),
+        image: shareImage(config.home.image, siteUrl),
       };
       return html.replace(/%(\w+)%/g, (m, key) => (key in values ? escape(values[key]) : m));
     },
